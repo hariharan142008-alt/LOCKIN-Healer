@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+desktop/assets/breathing-guide.m4a
+*.sqlite*
+*vault*.json
+client_secret*.json
+.env*
+*.pem
+*.key
+credentials*.json
+
+# Corpus and experimental checkpoints stay local.
+healer/local-corpus/
+healer/artifacts/

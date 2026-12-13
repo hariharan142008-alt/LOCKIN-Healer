@@ -1,0 +1,34 @@
+{"problem":"scroll_urge","emotion":"urge","prompt":"I've just sat down for my morning revision and I'm itching to click a Reel. The app is still closed."}
+{"problem":"scroll_urge","emotion":"neutral","prompt":"When I hit a tricky coding problem I reach for TikTok straight away. What could I do at that exact moment instead?"}
+{"problem":"scroll_regret","emotion":"guilt","prompt":"I watched clips all through breakfast and now I wish I'd spent that time on something else."}
+{"problem":"scroll_regret","emotion":"frustration","prompt":"I looked up one video before school and lost forty minutes. I've quit the app but I hate how the morning started."}
+{"problem":"sleep_scroll","emotion":"tired","prompt":"Feels rough getting up for the bus after lying awake watching Shorts with my phone next to the pillow."}
+{"problem":"sleep_scroll","emotion":"worry","prompt":"How do I keep late-night videos from pushing back bedtime? I have an early start tomorrow."}
+{"problem":"exam_worry","emotion":"worry","prompt":"Revision went fine but when the invigilator hands me the test my mind goes completely empty."}
+{"problem":"exam_worry","emotion":"worry","prompt":"There's a physics exam first thing tomorrow and I'm nervous I've forgotten how to answer problems on forces."}
+{"problem":"task_start","emotion":"overwhelmed","prompt":"I'm looking at the brief for my coursework. It seems enormous and I can't take the first step."}
+{"problem":"task_start","emotion":"neutral","prompt":"I want to get one thing done before first period. How should I begin making the slides for my talk?"}
+{"problem":"missed_deadline","emotion":"worry","prompt":"I spent last night watching clips and now yesterday's upload window for my project has closed. I'm worried about telling my lecturer."}
+{"problem":"missed_deadline","emotion":"neutral","prompt":"The deadline is in the past and my report is only partly written. How do I ask whether I can still turn it in?"}
+{"problem":"comparison","emotion":"sadness","prompt":"I feel like I'm miles behind my classmates whenever I hear them talking about their marks."}
+{"problem":"comparison","emotion":"frustration","prompt":"My friend learns the material on the first try, so I get frustrated comparing my own pace to theirs."}
+{"problem":"overload","emotion":"overwhelmed","prompt":"Before lunch I've got a lab to finish, a shift to confirm, and a group asking for changes. I can't pick what comes first."}
+{"problem":"overload","emotion":"overwhelmed","prompt":"Every task on my list feels equally urgent right now. How do I decide which one deserves my attention?"}
+{"problem":"rest_guilt","emotion":"guilt","prompt":"I went outside for a break after breakfast and spent the whole time thinking I should be doing coursework."}
+{"problem":"rest_guilt","emotion":"guilt","prompt":"Even when my work is finished I feel like I've done something wrong if I sit and rest."}
+{"problem":"friendship_conflict","emotion":"guilt","prompt":"I feel bad about snapping at my friend on the way to class. I want to make things right."}
+{"problem":"friendship_conflict","emotion":"frustration","prompt":"My friend and I argued over a group chat message. I'm still irritated and would like to clear it up without another fight."}
+{"problem":"loneliness","emotion":"lonely","prompt":"I eat alone before my morning lecture and miss having someone I can say hello to."}
+{"problem":"loneliness","emotion":"lonely","prompt":"I don't need a study plan. I feel disconnected from people in my new class and want to make a friend."}
+{"problem":"family_pressure","emotion":"worry","prompt":"At breakfast my family asked why my marks aren't like my cousin's. I'm worried about going home and talking about school again."}
+{"problem":"family_pressure","emotion":"frustration","prompt":"My parents keep telling me which course I have to choose, but I wish they'd hear what I want to study."}
+{"problem":"disappointing_grade","emotion":"sadness","prompt":"I felt crushed when I saw the mark on the exam I just got back. How can I work out what went wrong?"}
+{"problem":"disappointing_grade","emotion":"frustration","prompt":"I handed the project in on time and it got a low score anyway. I'd like to know what to change for the next one."}
+{"problem":"unknown","emotion":"neutral","prompt":"Can you tell me the capital of Iceland?"}
+{"problem":"unknown","emotion":"neutral","prompt":"How do I fix a squeaky bicycle brake?"}
+{"problem":"unknown","emotion":"neutral","prompt":"Write a query that joins the customers and orders tables."}
+{"problem":"unknown","emotion":"neutral","prompt":"When does the next train to the airport leave?"}
+{"problem":"unknown","emotion":"neutral","prompt":"I don't know. What do I do now?"}
+{"problem":"unknown","emotion":"neutral","prompt":"Which notebook colour should I buy?"}
+{"problem":"unknown","emotion":"neutral","prompt":"Tell me how to make rice for four people."}
+{"problem":"unknown","emotion":"neutral","prompt":"It happened again, can you help?"}

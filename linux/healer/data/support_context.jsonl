@@ -1,0 +1,48 @@
+{"prompt": "My planner is covered in labs, forms and rehearsals. Which one do I handle before the pile gets bigger?", "problem": "overload", "emotion": "overwhelmed"}
+{"prompt": "Help me sort five jobs for this week into things to do now and things that can wait.", "problem": "overload", "emotion": "neutral"}
+{"prompt": "Every email adds another thing I need to remember. I cannot keep track of all the moving pieces.", "problem": "overload", "emotion": "frustration"}
+{"prompt": "The slides, the field trip form and the lab prep all need attention before Thursday. How do I choose?", "problem": "overload", "emotion": "worry"}
+{"prompt": "Out of energy and I have a long list of unrelated jobs still to finish.", "problem": "overload", "emotion": "tired"}
+{"prompt": "There are six things on my plate and I feel frozen trying to decide which is urgent.", "problem": "overload", "emotion": "overwhelmed"}
+{"prompt": "It is not one hard assignment. My day is chopped between four courses and I keep losing track of priorities.", "problem": "overload", "emotion": "frustration"}
+{"prompt": "I can begin each task on its own, but the workload all together feels like too much.", "problem": "overload", "emotion": "worry"}
+{"prompt": "I finished the reading, watched one episode and felt undeserving of a night off.", "problem": "rest_guilt", "emotion": "guilt"}
+{"prompt": "Can I build some downtime into my study schedule even if I could technically do more?", "problem": "rest_guilt", "emotion": "neutral"}
+{"prompt": "I wake from a nap and immediately wonder if resting will cost me marks.", "problem": "rest_guilt", "emotion": "worry"}
+{"prompt": "I went to play guitar between study sessions and then felt I should have stayed at my desk.", "problem": "rest_guilt", "emotion": "guilt"}
+{"prompt": "I cannot enjoy a day off because I keep calling myself unproductive.", "problem": "rest_guilt", "emotion": "frustration"}
+{"prompt": "Done for the day but I feel wrong for taking time to recharge.", "problem": "rest_guilt", "emotion": "guilt"}
+{"prompt": "I know I am tired. Taking a proper break still feels like a decision I have to justify.", "problem": "rest_guilt", "emotion": "tired"}
+{"prompt": "I chose to go outside for half an hour. Now I am beating myself up for getting some rest instead of revising.", "problem": "rest_guilt", "emotion": "guilt"}
+{"prompt": "A friend repeated something I told them privately. I want to explain why I am upset without yelling.", "problem": "friendship_conflict", "emotion": "frustration"}
+{"prompt": "I teased my lab partner in front of our friends. They looked hurt. What could I say to them?", "problem": "friendship_conflict", "emotion": "guilt"}
+{"prompt": "A classmate I am close to got mad because I did not save them a seat. How do I clear the air?", "problem": "friendship_conflict", "emotion": "worry"}
+{"prompt": "A silly disagreement with a close friend made both of us stop talking. I miss how easy it used to be.", "problem": "friendship_conflict", "emotion": "sadness"}
+{"prompt": "How can two friends talk through different versions of a misunderstanding?", "problem": "friendship_conflict", "emotion": "neutral"}
+{"prompt": "My friend keeps cancelling plans at the last minute. I want a way to bring up that boundary.", "problem": "friendship_conflict", "emotion": "frustration"}
+{"prompt": "A friend asked to talk after the argument and I do not know how to start.", "problem": "friendship_conflict", "emotion": "worry"}
+{"prompt": "I am sorry I lashed out, but apologizing to my mate in person feels awkward.", "problem": "friendship_conflict", "emotion": "guilt"}
+{"prompt": "The dorm is full of people and I still spend my evenings without anyone to talk with.", "problem": "loneliness", "emotion": "lonely"}
+{"prompt": "I started at a new campus and have not found someone to spend the break with. How do I meet people?", "problem": "loneliness", "emotion": "worry"}
+{"prompt": "I am always alone at the library and I wish I had a study buddy.", "problem": "loneliness", "emotion": "sadness"}
+{"prompt": "Nobody here knows me well and I feel disconnected, even when I am surrounded by people.", "problem": "loneliness", "emotion": "lonely"}
+{"prompt": "I would like to make one or two friends in my programme. Where can I start?", "problem": "loneliness", "emotion": "neutral"}
+{"prompt": "I keep eating by myself in the cafeteria while other people sit together.", "problem": "loneliness", "emotion": "sadness"}
+{"prompt": "I am lonely and never know how to join a conversation in the common room.", "problem": "loneliness", "emotion": "frustration"}
+{"prompt": "I have not had a real conversation with a classmate in weeks. I want some company.", "problem": "loneliness", "emotion": "lonely"}
+{"prompt": "I want to choose art classes, but my guardian expects me to take engineering subjects.", "problem": "family_pressure", "emotion": "worry"}
+{"prompt": "My relatives say I owe them top marks for everything they have done. I feel like I let them down.", "problem": "family_pressure", "emotion": "guilt"}
+{"prompt": "At home all the talk is about my rank and my brother doing better. I want the comparisons to stop.", "problem": "family_pressure", "emotion": "frustration"}
+{"prompt": "My mother has picked my subjects and tutoring schedule. Their expectations feel like too much.", "problem": "family_pressure", "emotion": "overwhelmed"}
+{"prompt": "How should I tell my caregivers I want to pursue a different course than the one they prefer?", "problem": "family_pressure", "emotion": "neutral"}
+{"prompt": "My uncle says decent grades still are not good enough. It makes me feel small when we talk.", "problem": "family_pressure", "emotion": "sadness"}
+{"prompt": "The report itself is not my biggest worry. I am more afraid of what my parents will expect after seeing it.", "problem": "family_pressure", "emotion": "worry"}
+{"prompt": "My grandparents planned a career for me. I do not want that career, and admitting it feels ungrateful.", "problem": "family_pressure", "emotion": "guilt"}
+{"prompt": "My coursework was marked 54 and I cannot work out what the tutor wanted.", "problem": "disappointing_grade", "emotion": "frustration"}
+{"prompt": "I revised hard and failed the biology practical. The result is hard to accept.", "problem": "disappointing_grade", "emotion": "sadness"}
+{"prompt": "The assignment feedback is back and my points were lower than expected. How can I review what went wrong?", "problem": "disappointing_grade", "emotion": "neutral"}
+{"prompt": "I keep blaming myself for the mistakes on a graded worksheet I got back today.", "problem": "disappointing_grade", "emotion": "guilt"}
+{"prompt": "My last grade dropped a lot. I am not sure what to ask the instructor about it.", "problem": "disappointing_grade", "emotion": "worry"}
+{"prompt": "I was proud of my presentation until I saw the score. Now I feel discouraged.", "problem": "disappointing_grade", "emotion": "sadness"}
+{"prompt": "The assessor marked similar errors throughout my lab work and the grade was lousy. What do I do with that feedback?", "problem": "disappointing_grade", "emotion": "frustration"}
+{"prompt": "Other people did fine, but the real thing bothering me is the low mark on my own paper.", "problem": "disappointing_grade", "emotion": "sadness"}

@@ -1,0 +1,56 @@
+{"problem":"scroll_urge","emotion":"urge","prompt":"About to watch some clips instead of opening my revision notes."}
+{"problem":"scroll_urge","emotion":"urge","prompt":"Need to start studying, but my thumb is already hovering over Instagram."}
+{"problem":"scroll_urge","emotion":"neutral","prompt":"When a study block starts my first move is always to check the feed. How do I interrupt that?"}
+{"problem":"scroll_urge","emotion":"urge","prompt":"Haven't watched anything yet. Just want to click a short video so badly."}
+{"problem":"scroll_urge","emotion":"frustration","prompt":"Every time I put my laptop on the desk I reach for my phone before I even get to work."}
+{"problem":"scroll_urge","emotion":"neutral","prompt":"I open YouTube whenever the first step of my schoolwork looks annoying. What could replace that?"}
+{"problem":"scroll_urge","emotion":"worry","prompt":"The app is shut but I'm afraid I'll miss something if I don't check while working."}
+{"problem":"scroll_urge","emotion":"urge","prompt":"The first few minutes of revision make me want to open reels almost automatically."}
+{"problem":"scroll_regret","emotion":"guilt","prompt":"I just spent the whole breakfast break watching videos. Wish I hadn't."}
+{"problem":"scroll_regret","emotion":"frustration","prompt":"One clip at seven in the morning became a massive scroll. Ugh."}
+{"problem":"scroll_regret","emotion":"sadness","prompt":"I put the phone down after another scrolling session and feel sad about how I used my afternoon."}
+{"problem":"scroll_regret","emotion":"neutral","prompt":"I already watched a bunch of shorts and closed them. What's a sensible move with the time I've got now?"}
+{"problem":"scroll_regret","emotion":"guilt","prompt":"I went into Instagram by accident and didn't notice I'd wasted a chunk of the morning."}
+{"problem":"scroll_regret","emotion":"frustration","prompt":"Accidentally lost my free hour to reels. I did finally stop, but I'm annoyed."}
+{"problem":"scroll_regret","emotion":"guilt","prompt":"Opened one video as I was getting ready, then stayed in the feed. Now I feel bad."}
+{"problem":"scroll_regret","emotion":"neutral","prompt":"Not tempted anymore, just coming back from a long scroll. How do I reset my day?"}
+{"problem":"sleep_scroll","emotion":"tired","prompt":"Zonked before school because short videos kept me up much later than I planned."}
+{"problem":"sleep_scroll","emotion":"neutral","prompt":"How can I stop bringing an open TikTok feed with me when I go to bed?"}
+{"problem":"sleep_scroll","emotion":"worry","prompt":"I've got to be up early, and I'm worried I'll get into another midnight scroll tonight."}
+{"problem":"sleep_scroll","emotion":"tired","prompt":"Didn't sleep enough. Kept lying there with the screen on in bed."}
+{"problem":"sleep_scroll","emotion":"urge","prompt":"It's past bedtime and I'm tempted to swipe to the next video before I put my phone down."}
+{"problem":"sleep_scroll","emotion":"frustration","prompt":"I set a bedtime and ignore it while videos play. Then the alarm feels brutal."}
+{"problem":"sleep_scroll","emotion":"tired","prompt":"Reels until 2 a.m. Then I can't focus in the first class."}
+{"problem":"sleep_scroll","emotion":"guilt","prompt":"I promised I'd go to bed earlier and scrolled until I was half asleep again."}
+{"problem":"exam_worry","emotion":"worry","prompt":"When I read the test questions, I freeze, even if I revised that material."}
+{"problem":"exam_worry","emotion":"frustration","prompt":"In practice I know it. During a quiz I stare at the paper and nothing comes to mind."}
+{"problem":"exam_worry","emotion":"neutral","prompt":"Big test in the morning. What can I review quickly without cramming every topic?"}
+{"problem":"exam_worry","emotion":"worry","prompt":"My next exam is timed and I keep thinking I won't manage to finish."}
+{"problem":"exam_worry","emotion":"worry","prompt":"Afraid I'm going to draw a blank as soon as I'm handed the question sheet."}
+{"problem":"exam_worry","emotion":"overwhelmed","prompt":"The test is coming up and there are too many units to revise all at once."}
+{"problem":"exam_worry","emotion":"frustration","prompt":"I see the clock ticking in the exam and get stuck on the first problem."}
+{"problem":"exam_worry","emotion":"worry","prompt":"I don't know what is going to be on the test and I can't settle on anything to prepare."}
+{"problem":"task_start","emotion":"neutral","prompt":"Any simple way to get started on my oral presentation?"}
+{"problem":"task_start","emotion":"overwhelmed","prompt":"The screen is blank. I have to make a talk for class and don't know what to put first."}
+{"problem":"task_start","emotion":"frustration","prompt":"I keep deleting the start of the essay and still have no draft."}
+{"problem":"task_start","emotion":"neutral","prompt":"I've got all the notes but haven't started writing the paper. What first?"}
+{"problem":"task_start","emotion":"worry","prompt":"The report is going to be graded and I'm afraid I'll write something awful, so I haven't begun."}
+{"problem":"task_start","emotion":"overwhelmed","prompt":"I know what the project is about, but I can't figure out where to begin making it."}
+{"problem":"task_start","emotion":"neutral","prompt":"Help me turn this assignment brief into a tiny first action."}
+{"problem":"task_start","emotion":"frustration","prompt":"My opening slide isn't perfect so I've spent ages on it instead of making the rest."}
+{"problem":"missed_deadline","emotion":"guilt","prompt":"The upload portal won't take my work now. I forgot to submit it and the due time is over."}
+{"problem":"missed_deadline","emotion":"neutral","prompt":"I want to finish a paper that should already have been handed in. How do I handle that with my tutor?"}
+{"problem":"missed_deadline","emotion":"worry","prompt":"The submission window ended yesterday while I was out. Can I ask the teacher about handing in the file?"}
+{"problem":"missed_deadline","emotion":"frustration","prompt":"I clicked upload after the cutoff and the website rejected it. What would be useful to do next?"}
+{"problem":"missed_deadline","emotion":"guilt","prompt":"I kept browsing videos until I missed the last chance to hand in the lab."}
+{"problem":"missed_deadline","emotion":"overwhelmed","prompt":"An essay and a worksheet both went past their hand-in dates, and neither is finished yet."}
+{"problem":"missed_deadline","emotion":"worry","prompt":"I sent in the assignment this morning, but the listed deadline was last night. I'm unsure what happens now."}
+{"problem":"missed_deadline","emotion":"neutral","prompt":"Submission locked while I was getting the report ready. What should I say in a message?"}
+{"problem":"comparison","emotion":"frustration","prompt":"I'm still figuring out the lesson when everyone else is already done with the exercises."}
+{"problem":"comparison","emotion":"sadness","prompt":"My friend picks this up so quickly and it makes me feel like the slow one."}
+{"problem":"comparison","emotion":"worry","prompt":"All the people in my class seem further ahead. I'm worried I'm behind the pace I should be at."}
+{"problem":"comparison","emotion":"neutral","prompt":"I want to measure my own progress without using other people's scores as my ruler."}
+{"problem":"comparison","emotion":"frustration","prompt":"I kept checking how quickly my partner got through the same chapter and got annoyed at myself."}
+{"problem":"comparison","emotion":"sadness","prompt":"I see people's study setup photos online and think I must be doing it wrong."}
+{"problem":"comparison","emotion":"guilt","prompt":"I felt jealous when the rest of my group got better results. I don't want to keep ranking myself that way."}
+{"problem":"comparison","emotion":"overwhelmed","prompt":"Every classmate seems to be learning faster and doing more activities. I keep comparing every part of my week to theirs."}

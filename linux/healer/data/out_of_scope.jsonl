@@ -1,0 +1,60 @@
+{"problem": "unknown", "emotion": "neutral", "prompt": "Name the planets in order from the Sun."}
+{"problem": "unknown", "emotion": "neutral", "prompt": "What is the population of Brazil?"}
+{"problem": "unknown", "emotion": "neutral", "prompt": "Can you explain why leaves turn red in autumn?"}
+{"problem": "unknown", "emotion": "neutral", "prompt": "Who wrote Pride and Prejudice?"}
+{"problem": "unknown", "emotion": "neutral", "prompt": "How far away is the Moon?"}
+{"problem": "unknown", "emotion": "neutral", "prompt": "Show me how to compute the area of a triangle."}
+{"problem": "unknown", "emotion": "neutral", "prompt": "Explain the difference between mitosis and meiosis."}
+{"problem": "unknown", "emotion": "neutral", "prompt": "What are the main causes of the French Revolution?"}
+{"problem": "unknown", "emotion": "neutral", "prompt": "Give me five examples of irregular English verbs."}
+{"problem": "unknown", "emotion": "neutral", "prompt": "How do I solve this quadratic equation?"}
+{"problem": "unknown", "emotion": "neutral", "prompt": "Write code to turn a list of names into a CSV file."}
+{"problem": "unknown", "emotion": "neutral", "prompt": "How do I set a variable in a shell command?"}
+{"problem": "unknown", "emotion": "neutral", "prompt": "How can I connect my laptop to a Bluetooth speaker?"}
+{"problem": "unknown", "emotion": "neutral", "prompt": "Which charger works with an Android phone?"}
+{"problem": "unknown", "emotion": "neutral", "prompt": "Can you troubleshoot my Wi-Fi disconnecting every night?"}
+{"problem": "unknown", "emotion": "neutral", "prompt": "Why does my laptop screen turn off after two minutes?"}
+{"problem": "unknown", "emotion": "neutral", "prompt": "Can you change the volume settings on this device?"}
+{"problem": "unknown", "emotion": "neutral", "prompt": "I lost my earbuds. Can you tell me where they are?"}
+{"problem": "unknown", "emotion": "neutral", "prompt": "What should I cook with two tomatoes and a cup of rice?"}
+{"problem": "unknown", "emotion": "neutral", "prompt": "Can you recommend a restaurant for lunch?"}
+{"problem": "unknown", "emotion": "neutral", "prompt": "How long does it take to bake a potato?"}
+{"problem": "unknown", "emotion": "neutral", "prompt": "Tell me a joke about a cat."}
+{"problem": "unknown", "emotion": "neutral", "prompt": "What movies are playing this weekend?"}
+{"problem": "unknown", "emotion": "neutral", "prompt": "Which team is on top of the league table?"}
+{"problem": "unknown", "emotion": "neutral", "prompt": "What time will sunrise be tomorrow in Chennai?"}
+{"problem": "unknown", "emotion": "neutral", "prompt": "Will it rain tomorrow afternoon?"}
+{"problem": "unknown", "emotion": "neutral", "prompt": "How do I book a train ticket?"}
+{"problem": "unknown", "emotion": "neutral", "prompt": "Write a packing list for a weekend trip."}
+{"problem": "unknown", "emotion": "neutral", "prompt": "How much is a train ticket to Bengaluru?"}
+{"problem": "unknown", "emotion": "neutral", "prompt": "Give me directions to the nearest library."}
+{"problem": "unknown", "emotion": "neutral", "prompt": "What should I take for a headache?"}
+{"problem": "unknown", "emotion": "neutral", "prompt": "My throat hurts every time I swallow. Can you diagnose it?"}
+{"problem": "unknown", "emotion": "neutral", "prompt": "Can you tell me which medicine to take for an upset stomach?"}
+{"problem": "unknown", "emotion": "neutral", "prompt": "I need legal advice about a contract I just signed."}
+{"problem": "unknown", "emotion": "neutral", "prompt": "Tell me where to invest my savings for the next year."}
+{"problem": "unknown", "emotion": "neutral", "prompt": "I need help with something."}
+{"problem": "unknown", "emotion": "neutral", "prompt": "Can you tell me what to do?"}
+{"problem": "unknown", "emotion": "neutral", "prompt": "It happened again. What now?"}
+{"problem": "unknown", "emotion": "neutral", "prompt": "I am really upset and do not know what to say yet."}
+{"problem": "unknown", "emotion": "neutral", "prompt": "Could you respond to this?"}
+{"problem": "unknown", "emotion": "neutral", "prompt": "Can we chat about something else?"}
+{"problem": "unknown", "emotion": "neutral", "prompt": "I have a question that might be difficult."}
+{"problem": "unknown", "emotion": "neutral", "prompt": "Can you summarize the book for my assignment?"}
+{"problem": "unknown", "emotion": "neutral", "prompt": "When does my school publish the final exam timetable?"}
+{"problem": "unknown", "emotion": "neutral", "prompt": "Can you predict the marks I will get on my next test?"}
+{"prompt": "Where do I cancel my monthly streaming membership?", "problem": "unknown", "emotion": "neutral"}
+{"prompt": "How do I remove the debit card from my Netflix account?", "problem": "unknown", "emotion": "neutral"}
+{"prompt": "Is there a different subscription plan for YouTube Music?", "problem": "unknown", "emotion": "neutral"}
+{"prompt": "What does the gear in the top right of TikTok settings do?", "problem": "unknown", "emotion": "neutral"}
+{"prompt": "Where do I see the charges for the previous video subscription?", "problem": "unknown", "emotion": "neutral"}
+{"prompt": "How do I open the transcript of a tutorial on YouTube?", "problem": "unknown", "emotion": "neutral"}
+{"prompt": "Can you condense a video transcript into a page of bullet points?", "problem": "unknown", "emotion": "neutral"}
+{"prompt": "What controls the resolution when a clip streams?", "problem": "unknown", "emotion": "neutral"}
+{"prompt": "Show me a spreadsheet formula to mark due dates in yellow.", "problem": "unknown", "emotion": "neutral"}
+{"prompt": "How do I create a sorted deadline column in Google Sheets?", "problem": "unknown", "emotion": "neutral"}
+{"prompt": "Write a Python script to convert a list of deadlines into a calendar file.", "problem": "unknown", "emotion": "neutral"}
+{"prompt": "What are the shortcut keys for showing a slide deck on a projector?", "problem": "unknown", "emotion": "neutral"}
+{"prompt": "Explain the grading formula: average the lab marks and multiply by point four.", "problem": "unknown", "emotion": "neutral"}
+{"prompt": "I want a definition of the word loneliness for a vocabulary quiz.", "problem": "unknown", "emotion": "neutral"}
+{"prompt": "How does my laptop adjust the time it goes to sleep?", "problem": "unknown", "emotion": "neutral"}

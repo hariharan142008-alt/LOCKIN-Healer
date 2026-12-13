@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f6f1">
+  <title>Healer · LOCKIN</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/chat.js" defer></script>
+</head>
+<body>
+  <main class="workspace">
+    <header class="topbar">
+      <div class="brand"><span class="brain" aria-hidden="true">🧠</span><div><h1>Healer</h1><span class="brand-subtitle">LOCKIN</span></div></div>
+      <div class="actions" id="actions" hidden>
+        <button id="clear" type="button" class="secondary">Clear chat</button>
+        <button id="logout" type="button" class="secondary">Sign out</button>
+      </div>
+    </header>
+    <section id="login" class="login-panel">
+      <h2>Open your focus space.</h2>
+      <p>Sign in with your private access code to use Healer on this device.</p>
+      <form id="login-form">
+        <label for="code">Access code</label>
+        <input id="code" type="password" required maxlength="128" autocomplete="current-password">
+        <button type="submit" id="sign-in">Sign in</button>
+      </form>
+      <p id="login-status" class="status" role="status"></p>
+    </section>
+    <section id="chat" class="chat-panel" hidden>
+      <div class="connection"><span class="connection-dot"></span><span>Cloud AI</span><span>Conversations clear when you close this page.</span></div>
+      <div id="transcript" class="transcript" role="log" aria-live="polite">
+        <div class="welcome" id="welcome"><h2>How can I help today?</h2><p>Study, focus, or talk through what’s on your mind.</p></div>
+      </div>
+      <form id="composer" class="composer">
+        <label class="sr-only" for="message">Message Healer</label>
+        <textarea id="message" placeholder="What's on your mind?" maxlength="2000" rows="2" required></textarea>
+        <button id="send" type="submit">Send</button>
+      </form>
+      <p id="chat-status" class="status" role="status">Your text is processed in the cloud. AI can make mistakes.</p>
+    </section>
+  </main>
+</body>
+</html>
