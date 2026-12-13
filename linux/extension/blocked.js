@@ -8,7 +8,7 @@ async function init(){
   const state=await status();
   if(kind==='commitment'){
     $('heading').textContent='Your 21-day commitment'; $('limit-message').textContent='This social site is paused during your commitment.';
-    $('footnote').textContent='An emergency stop is available in the H² notebook.'; $('breathe').hidden=false;
+    $('footnote').textContent='An emergency stop is available in the DEVIL notebook.'; $('breathe').hidden=false;
     $('study-time').textContent=state.commitmentEnd ? 'Ends '+new Date(state.commitmentEnd).toLocaleString() : 'Commitment ended. You can return to the site.';
   } else if(kind==='study'){
     $('heading').textContent='Your study time ✎';$('limit-message').textContent='This site is paused during your study session.';
@@ -23,13 +23,13 @@ async function init(){
   } else $('limit-message').textContent=kind==='netflix'?'You’ve reached your 45-minute Netflix limit for today.':'You’ve reached your five-minute social media limit for today.';
 }
 $('continue').addEventListener('click',async()=>{const result=await chrome.runtime.sendMessage({type:'continue'}).catch(()=>({ok:false}));if(!result?.ok)$('feedback').textContent=result?.error||'Unable to continue. Open the site again.';});
-$('start-study').addEventListener('click',async()=>{const result=await chrome.runtime.sendMessage({type:'study_start'}).catch(()=>({ok:false}));$('feedback').textContent=result?.ok?'Study started for 25 minutes.':result?.error||'Open the LOCKIN companion to start Study.';});
-$('breathe').addEventListener('click',async()=>{const result=await chrome.runtime.sendMessage({type:'breathe60'}).catch(()=>({ok:false}));$('feedback').textContent=result?.ok?'The companion will open a short breathing pause.':result?.error||'Open the LOCKIN companion first.';});
+$('start-study').addEventListener('click',async()=>{const result=await chrome.runtime.sendMessage({type:'study_start'}).catch(()=>({ok:false}));$('feedback').textContent=result?.ok?'Study started for 25 minutes.':result?.error||'Open the DEVIL companion to start Study.';});
+$('breathe').addEventListener('click',async()=>{const result=await chrome.runtime.sendMessage({type:'breathe60'}).catch(()=>({ok:false}));$('feedback').textContent=result?.ok?'The companion will open a short breathing pause.':result?.error||'Open the DEVIL companion first.';});
 $('urge').addEventListener('click',async()=>{const result=await chrome.runtime.sendMessage({type:'urge',category:'entertainment'}).catch(()=>({ok:false}));$('feedback').textContent=result?.ok?'Noted. Take the next moment at your own pace.':result?.error||'Could not save the note.';if(result?.ok)$('urge').disabled=true;});
 $('offline').addEventListener('click', async () => {
   const result = await chrome.runtime.sendMessage({type: 'open_support'}).catch(() => ({ok: false}));
   $('feedback').textContent = result?.ok
     ? 'Requested Healer. If it does not open, click Healer under the desktop brain.'
-    : 'Open H² LOCKIN on your desktop and choose Healer.';
+    : 'Open DEVIL on your desktop and choose Healer.';
 });
 init();

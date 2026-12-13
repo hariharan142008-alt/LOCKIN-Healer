@@ -1,5 +1,7 @@
 # Healer research model
 
+**Status: Under active development.** Formerly LOCKIN. Features and platform coverage are evolving.
+
 Healer is a small, custom neural language model for exploring study and focus support. Its weights start from a seeded random distribution. The tokenizer is raw UTF-8 bytes and the implementation uses NumPy for mathematics. Training does not call another model or copy a pretrained checkpoint. No journal, browsing history, or private chat data enters the pipeline.
 
 The current architecture has an embedding table, one gated recurrent layer, and a next-byte decoder. It generates text byte by byte. The first run tests whether the model learns patterns in licensed educational writing. Learning those patterns does not establish that it can follow instructions, hold a conversation, give accurate advice, or handle distress.
@@ -26,6 +28,6 @@ The trainer accepts optional `--dialogues PATH --dialogue-steps N` for human-aut
 
 ## Phone portability
 
-The `HLR1` checkpoint is a small binary file of float32 weights. The [Kotlin inference component](mobile/README.md) reads it directly without Ollama or a network connection. It can be used from Android code on a background thread. The LOCKIN Android app does not yet ship this experimental model. Before shipping, a candidate needs to pass held-out tests on instruction following, useful answers, handling unclear questions and distress, and on-device memory and speed.
+The `HLR1` checkpoint is a small binary file of float32 weights. The [Kotlin inference component](mobile/README.md) reads it directly without Ollama or a network connection. It can be used from Android code on a background thread. The DEVIL Android app does not yet ship this experimental model. Before shipping, a candidate needs to pass held-out tests on instruction following, useful answers, handling unclear questions and distress, and on-device memory and speed.
 
 The research checkpoint runs through the inspection tool only. In the Linux notebook, **Healer** keeps the activity tools and human-help button available while a chat model is being validated. Training data and experimental weights stay local and are excluded from source control.

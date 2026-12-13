@@ -193,7 +193,7 @@ private fun HealerScreen(model: HealerViewModel, onBack: () -> Unit) {
         topBar = {
             TopAppBar(
                 title = { Text("Healer", fontWeight = FontWeight.Bold, color = Ink) },
-                navigationIcon = { IconButton(onClick = onBack) { Icon(Icons.AutoMirrored.Filled.ArrowBack, "Back to LOCKIN") } },
+                navigationIcon = { IconButton(onClick = onBack) { Icon(Icons.AutoMirrored.Filled.ArrowBack, "Back to DEVIL") } },
                 actions = {
                     IconButton(enabled = !state.busy, onClick = { model.refresh() }) { Icon(Icons.Default.Refresh, "Refresh connection") }
                     IconButton(enabled = !state.busy, onClick = { model.clear() }) { Icon(Icons.Default.DeleteOutline, "Clear chat") }

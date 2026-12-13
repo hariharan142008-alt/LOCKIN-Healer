@@ -27,7 +27,7 @@ def pair_phone(serial, token):
     command = f"run-as {PACKAGE} sh -c 'umask 077; mkdir -p files/healer; cat > files/healer/pair'"
     result = adb(serial, 'shell', '-T', command, data=token.encode('ascii'))
     if result.returncode:
-        raise RuntimeError('Could not pair the installed debug LOCKIN app.')
+        raise RuntimeError('Could not pair the installed debug DEVIL app.')
     if adb(serial, 'reverse', f'tcp:{PORT}', f'tcp:{PORT}').returncode:
         raise RuntimeError('Could not create the private USB connection.')
 

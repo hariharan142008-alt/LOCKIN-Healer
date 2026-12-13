@@ -1,6 +1,8 @@
 # Healer Cloud
 
-This is the shared HTTPS service for Healer in LOCKIN 1.8.0 and the web chat. It uses Cloudflare Workers AI with the Qwen3.8 27B model binding, leaving model credentials and inference on the cloud host. The Android app retains the offline phone and private USB modes.
+**Status: Under active development.** Cloud hosting is not yet deployed.
+
+This is the shared HTTPS service for Healer in DEVIL 1.8.0 and the web chat. It uses Cloudflare Workers AI with the Qwen3.8 27B model binding, leaving model credentials and inference on the cloud host. The Android app retains the offline phone and private USB modes.
 
 ## Deployment prerequisite
 
@@ -31,7 +33,7 @@ The deployed service remains unavailable for chat until the secret is set. The a
 
 The account owner controls the private access code. This single-user preview uses a 12-hour session. Rotate the access code on the server to invalidate existing sessions. Each chat lives in client memory, and no conversation database is created. The browser uses a secure HTTP-only cookie; Android retains its session credential in memory. Multi-user registration, Google OAuth and persistent cross-device history require separate identity and storage configuration.
 
-Cloud requests contain the latest text and at most six recent conversation turns. LOCKIN does not upload usage statistics, browser hosts or journal entries. The [Workers AI data usage policy](https://developers.cloudflare.com/workers-ai/platform/data-usage/) describes provider processing. The [Qwen model page](https://developers.cloudflare.com/workers-ai/models/qwen3.8-27b/) describes its supported inference features.
+Cloud requests contain the latest text and at most six recent conversation turns. DEVIL does not upload usage statistics, browser hosts or journal entries. The [Workers AI data usage policy](https://developers.cloudflare.com/workers-ai/platform/data-usage/) describes provider processing. The [Qwen model page](https://developers.cloudflare.com/workers-ai/models/qwen3.8-27b/) describes its supported inference features.
 
 ## Local checks
 

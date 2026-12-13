@@ -1,5 +1,5 @@
 #!/usr/bin/python3
-"""LOCKIN desktop companion: local time estimates and optional breathing reminders."""
+"""DEVIL desktop companion: local time estimates and optional breathing reminders."""
 import argparse
 import datetime
 import fcntl
@@ -82,11 +82,11 @@ def duration(seconds):
 class Breathing(Gtk.Window):
     def __init__(self, app, seconds=180):
         self.seconds=seconds
-        super().__init__(title='LOCKIN · breathing break'); self.app=app; self.set_default_size(430,420)
+        super().__init__(title='DEVIL · breathing break'); self.app=app; self.set_default_size(430,420)
         self.start_time=None; self.last_phase=None; self.closed=False; self.audio=None; self.player=None; self.guided=False
         self.connect('destroy', self.on_close)
         outer=Gtk.Box(orientation=Gtk.Orientation.VERTICAL,spacing=12,margin=26); self.add(outer)
-        outer.pack_start(label('LOCKIN  /  A MOMENT TO RESET','eyebrow'),False,False,0)
+        outer.pack_start(label('DEVIL  /  A MOMENT TO RESET','eyebrow'),False,False,0)
         outer.pack_start(label('Take a little pause.','title'),False,False,0)
         outer.pack_start(label('Breathe comfortably and skip holds if you need to. '+('This pause is one minute.' if self.seconds==60 else 'The recording is about five minutes; the silent guide is three.'),'popup-message'),False,False,0)
         card=Gtk.Box(orientation=Gtk.Orientation.VERTICAL,spacing=10,margin_top=3,margin_bottom=3); card.get_style_context().add_class('popup-card'); outer.pack_start(card,True,True,0)
@@ -152,13 +152,13 @@ class Breathing(Gtk.Window):
 
 class Dashboard(Gtk.Window):
     def __init__(self, app):
-        super().__init__(title='H² LOCKIN · your space'); self.app=app; self.set_default_size(790,680)
+        super().__init__(title='DEVIL · your space'); self.app=app; self.set_default_size(790,680)
         self.connect('destroy',self.dashboard_closed)
         self.get_style_context().add_class('notebook-page')
         frame=Gtk.Box(orientation=Gtk.Orientation.VERTICAL,spacing=12,margin=24); self.add(frame)
         header=Gtk.Box(spacing=16); frame.pack_start(header,False,False,0)
         intro=Gtk.Box(orientation=Gtk.Orientation.VERTICAL,spacing=4); header.pack_start(intro,True,True,0)
-        intro.pack_start(label('H² LOCKIN  /  YOUR FOCUS SPACE','eyebrow'),False,False,0)
+        intro.pack_start(label('DEVIL  /  YOUR FOCUS SPACE','eyebrow'),False,False,0)
         intro.pack_start(label('A little space for you.','dashboard-heading'),False,False,0)
         intro.pack_start(label('Take things one moment at a time.','dashboard-subheading'),False,False,0)
         if BRAIN.is_file():
@@ -442,7 +442,7 @@ class Dashboard(Gtk.Window):
 
 class Companion(Gtk.Window):
     def __init__(self):
-        super().__init__(title='H² LOCKIN companion'); self.ledger=Ledger(); self.vault=Vault(); self.dashboard=None; self.breathing=None; self.reminder=None
+        super().__init__(title='DEVIL companion'); self.ledger=Ledger(); self.vault=Vault(); self.dashboard=None; self.breathing=None; self.reminder=None
         self.day=datetime.date.today().isoformat(); self.last_tick=time.monotonic(); self.focus_seconds=0; self.last_midnight_notice=self.ledger.get('last_reset_notice','')
         previous_day=self.ledger.get('last_seen_day',self.day); self.ledger.set('last_seen_day',self.day)
         if previous_day != self.day and self.last_midnight_notice != self.day:
@@ -453,17 +453,17 @@ class Companion(Gtk.Window):
         if visual: self.set_visual(visual)
         self.set_app_paintable(True)
         self.connect('draw',self.draw_transparent)
-        self.set_title('LOCKIN brain companion')
+        self.set_title('DEVIL brain companion')
         self.pet=Gtk.Button(); self.pet.get_style_context().add_class('pet-button')
         self.pet.set_tooltip_text('Open notebook. Drag to move. Choose Healer below to open its activity tools.')
-        self.pet.get_accessible().set_name('Open LOCKIN dashboard')
+        self.pet.get_accessible().set_name('Open DEVIL dashboard')
         if BRAIN.is_file():
             pix=GdkPixbuf.Pixbuf.new_from_file_at_scale(str(BRAIN),128,128,True)
             self.brain_image=Gtk.Image.new_from_pixbuf(pix)
             self.brain_canvas=Gtk.Fixed(); self.brain_canvas.set_size_request(128,154)
             self.brain_canvas.put(self.brain_image,0,22); self.pet.add(self.brain_canvas)
             GLib.timeout_add(40,self.animate_pet)
-        else: self.pet.set_label('LOCKIN')
+        else: self.pet.set_label('DEVIL')
         self.pet.connect('clicked',self.pet_clicked)
         self.pet.add_events(Gdk.EventMask.BUTTON_PRESS_MASK | Gdk.EventMask.BUTTON_RELEASE_MASK | Gdk.EventMask.POINTER_MOTION_MASK)
         self.pet.connect('button-press-event',self.pet_press); self.pet.connect('motion-notify-event',self.pet_motion)
@@ -471,7 +471,7 @@ class Companion(Gtk.Window):
         pet_controls.pack_start(self.pet, True, True, 0)
         self.chat_shortcut = Gtk.Button(label='Healer', halign=Gtk.Align.CENTER)
         self.chat_shortcut.get_style_context().add_class('pet-chat')
-        self.chat_shortcut.get_accessible().set_name('Open H² Healer')
+        self.chat_shortcut.get_accessible().set_name('Open DEVIL Healer')
         self.chat_shortcut.connect('clicked', lambda *_: self.open_support())
         pet_controls.pack_start(self.chat_shortcut, False, False, 0)
         self.add(pet_controls); self.drag_origin=None; self.jump_started=None
@@ -501,7 +501,7 @@ class Companion(Gtk.Window):
     def pet_press(self,widget,event):
         if event.button==3:
             menu=Gtk.Menu()
-            for caption,callback in [('Open notebook',self.open_dashboard),('Healer',self.open_support),('Study',self.open_study),('Minimize',self.iconify),('Quit LOCKIN',self.quit)]:
+            for caption,callback in [('Open notebook',self.open_dashboard),('Healer',self.open_support),('Study',self.open_study),('Minimize',self.iconify),('Quit DEVIL',self.quit)]:
                 item=Gtk.MenuItem(label=caption); item.connect('activate',lambda _item,cb=callback:cb()); menu.append(item)
             menu.show_all(); menu.popup_at_pointer(event); return True
         if event.button==1:
@@ -571,10 +571,10 @@ class Companion(Gtk.Window):
         dialog.connect('response',lambda w,*_:w.destroy()); dialog.show_all(); dialog.present()
     def show_drift(self,session):
         if self.reminder: return False
-        w=Gtk.Window(title='LOCKIN · check-in'); self.reminder=w; w.set_default_size(430,300)
+        w=Gtk.Window(title='DEVIL · check-in'); self.reminder=w; w.set_default_size(430,300)
         w.connect('destroy',lambda *_:setattr(self,'reminder',None))
         outer=Gtk.Box(orientation=Gtk.Orientation.VERTICAL,spacing=12,margin=26); w.add(outer)
-        outer.pack_start(label('LOCKIN  /  A GENTLE CHECK-IN','eyebrow'),False,False,0)
+        outer.pack_start(label('DEVIL  /  A GENTLE CHECK-IN','eyebrow'),False,False,0)
         outer.pack_start(label('A moment to check in.','title'),False,False,0)
         mix=self.ledger.drift_mix(time.time()-1800,time.time()); known=sum(mix.get(k,0) for k in ('Study','Leisure','Neutral'))
         word='mostly leisure' if known and mix.get('Leisure',0)/known>0.5 else 'more leisure than earlier'
@@ -592,10 +592,10 @@ class Companion(Gtk.Window):
         self.breathing.show_all(); self.breathing.present()
     def reminder_window(self,reset=False):
         if self.reminder: return False
-        w=Gtk.Window(title='LOCKIN · '+('daily reset' if reset else 'breathing reminder')); self.reminder=w; w.set_default_size(430,300)
+        w=Gtk.Window(title='DEVIL · '+('daily reset' if reset else 'breathing reminder')); self.reminder=w; w.set_default_size(430,300)
         w.connect('destroy',lambda *_:setattr(self,'reminder',None))
         outer=Gtk.Box(orientation=Gtk.Orientation.VERTICAL,spacing=12,margin=26); w.add(outer)
-        outer.pack_start(label('LOCKIN  /  YOUR FOCUS SPACE','eyebrow'),False,False,0)
+        outer.pack_start(label('DEVIL  /  YOUR FOCUS SPACE','eyebrow'),False,False,0)
         outer.pack_start(label('A fresh page.' if reset else 'A moment to pause.','title'),False,False,0)
         card=Gtk.Box(orientation=Gtk.Orientation.VERTICAL,spacing=8,margin_top=2,margin_bottom=4); card.get_style_context().add_class('popup-card'); outer.pack_start(card,True,True,0)
         card.pack_start(label('YOUR DAILY RESET' if reset else 'A LITTLE BREATHING BREAK','eyebrow'),False,False,0)
@@ -651,7 +651,7 @@ class Companion(Gtk.Window):
         return True
 
 def main():
-    parser = argparse.ArgumentParser(description='Open the H² LOCKIN desktop companion.')
+    parser = argparse.ArgumentParser(description='Open the DEVIL desktop companion.')
     view = parser.add_mutually_exclusive_group()
     view.add_argument('--open-dashboard', dest='action', action='store_const', const='open_dashboard')
     view.add_argument('--open-support', dest='action', action='store_const', const='open_support')

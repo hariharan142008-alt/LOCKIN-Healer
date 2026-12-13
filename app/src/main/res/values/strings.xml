@@ -1,4 +1,4 @@
 <resources>
-    <string name="app_name">LOCKIN</string>
+    <string name="app_name">DEVIL</string>
     <string name="accessibility_description">Measures time in selected apps and opted-in browsers and counts accessible scroll signals. It can return an app or browser to Home at the fixed daily limit. In selected browsers it can also check the address-bar host against Instagram/YouTube tracking and encrypted website rules. It does not read page text or send the current host.</string>
 </resources>

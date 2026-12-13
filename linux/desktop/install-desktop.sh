@@ -12,6 +12,6 @@ import pathlib,sys
 path=sys.argv[1]
 # Desktop Entry Exec escaping: quote paths, escaping backslash and double quote.
 quoted='"'+path.replace('\\','\\\\').replace('"','\\"').replace('`','\\`').replace('$','\\$')+'"'
-pathlib.Path(sys.argv[2]).write_text('[Desktop Entry]\nType=Application\nName=LOCKIN Companion\nExec=/usr/bin/python3 '+quoted+'\nTerminal=false\nX-GNOME-Autostart-enabled=true\n')
+pathlib.Path(sys.argv[2]).write_text('[Desktop Entry]\nType=Application\nName=DEVIL Companion\nExec=/usr/bin/python3 '+quoted+'\nTerminal=false\nX-GNOME-Autostart-enabled=true\n')
 PY
-printf '%s\n' "LOCKIN companion will start after login. To undo, delete: $AUTOSTART"
+printf '%s\n' "DEVIL companion will start after login. To undo, delete: $AUTOSTART"

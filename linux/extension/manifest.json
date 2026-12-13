@@ -1,6 +1,6 @@
 {
   "manifest_version": 3,
-  "name": "LOCKIN Focus",
+  "name": "DEVIL Focus",
   "version": "1.3.0",
   "description": "Local social media and separate Netflix focus limits.",
   "permissions": [
@@ -20,7 +20,7 @@
   },
   "action": {
     "default_popup": "popup.html",
-    "default_title": "LOCKIN"
+    "default_title": "DEVIL"
   },
   "content_security_policy": {
     "extension_pages": "script-src 'self'; object-src 'self'"

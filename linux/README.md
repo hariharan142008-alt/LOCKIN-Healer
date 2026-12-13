@@ -1,4 +1,6 @@
-# H² LOCKIN for Linux
+# DEVIL for Linux — DEVelopment In Life
+
+**Status: Under active development.** Formerly LOCKIN. Features and platform coverage are evolving.
 
 A local Chrome focus extension with a GNOME desktop companion. Android and Linux data are separate.
 
@@ -49,11 +51,11 @@ The GNOME helper minimizes the focused application if it matches a user-labelled
 
 Early exit is available in the Study dialog after a 60-second wait and the sentence shown there. Completed and early-ended sessions are recorded separately. The focus page offers an urge note and a one-minute breathing request. Urge notes store a timestamp and broad category, not a URL; they are counts of logged urges, not proof that an urge was resisted.
 
-Outside Study, an optional five-to-ten-second pause appears before listed entertainment loads; Settings has the off switch, late-night hour and hostname list. The pause temporarily keeps the requested address in extension memory so Continue can return to it, but LOCKIN does not save it to disk. If Chrome suspends the extension and the address is lost, reopen the site. Chrome itself maintains its own browser history. Your social and Netflix daily limits still apply.
+Outside Study, an optional five-to-ten-second pause appears before listed entertainment loads; Settings has the off switch, late-night hour and hostname list. The pause temporarily keeps the requested address in extension memory so Continue can return to it, but DEVIL does not save it to disk. If Chrome suspends the extension and the address is lost, reopen the site. Chrome itself maintains its own browser history. Your social and Netflix daily limits still apply.
 
 While the companion is active and unlocked, local five-second samples support optional drift check-ins after 90 active minutes by default, adjustable in Settings. A five-minute gap begins a new session. User-assigned labels override suggested defaults; unclassified time is not assumed productive or leisure. The Today section reports local daily/weekly study totals, early endings, logged urges and longest active session. Activity samples are estimates, and the desktop app and site records can overlap.
 
-The notebook has Today, Breathe, Quiet time, Journal and Settings sections. A per-user H² LOCKIN application launcher is installed. Open Journal and choose **Set up encrypted journal** to create `~/Documents/H2 Vault/H2-vault.json`. Choose a password locally and securely save the one-time recovery key. The app verifies encrypted copies before removing entries from the old live journal table. Cancelling setup leaves the current journal untouched. Existing backups, SQLite journals or storage snapshots may still contain earlier unencrypted copies. File dates and vault metadata are visible; entry contents are encrypted. Opening the folder itself is not face-protected.
+The notebook has Today, Breathe, Quiet time, Journal and Settings sections. A per-user DEVIL application launcher is provided. Existing installation and vault paths retain their original names so current data remains accessible. Open Journal and choose **Set up encrypted journal** to create `~/Documents/H2 Vault/H2-vault.json`. Choose a password locally and securely save the one-time recovery key. The app verifies encrypted copies before removing entries from the old live journal table. Cancelling setup leaves the current journal untouched. Existing backups, SQLite journals or storage snapshots may still contain earlier unencrypted copies. File dates and vault metadata are visible; entry contents are encrypted. Opening the folder itself is not face-protected.
 
 Unlock the journal using the password or recovery key, choose the date, and type to save encrypted entries. Locking or closing the notebook removes the app's in-memory key reference. Clearing activity history does not remove encrypted journal entries. Losing both the password and recovery key makes the vault unrecoverable; keep an independent backup of the vault file and recovery key.
 
